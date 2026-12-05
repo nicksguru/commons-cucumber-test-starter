@@ -49,6 +49,31 @@ See full version history on
 
 To browse the API documentation, click [here](https://nicks.guru/commons/commons-cucumber-test-starter/apidocs).
 
+### Usage Examples
+
+Copy-paste-ready boilerplate for the classes of this module, one page per class (docs mirror the package structure).
+
+#### `guru.nicks.commons.cucumber` — suite configuration and shared steps
+
+| Class | Purpose |
+|---|---|
+| [CucumberConstants](docs/guru/nicks/commons/cucumber/CucumberConstants.md) | Shared suite constants: engine ID, glue package, feature classpath, tag filter, report plugins |
+| [CucumberTestsBase](docs/guru/nicks/commons/cucumber/CucumberTestsBase.md) | JUnit 5 `@Suite` base class — extend it to run all Cucumber features of a Maven module |
+| [NumberCommonSteps](docs/guru/nicks/commons/cucumber/NumberCommonSteps.md) | `Given` steps storing up to three `int`/`long`/`double` values into `NumberWorld` |
+| [RestCommonSteps](docs/guru/nicks/commons/cucumber/RestCommonSteps.md) | MockMvc steps: endpoint template + variables, POST invocation, HTTP status assertion |
+| [SecurityCommonSteps](docs/guru/nicks/commons/cucumber/SecurityCommonSteps.md) | Steps impersonating an admin or resetting to anonymous via `SecurityContextHolder` |
+| [TextCommonSteps](docs/guru/nicks/commons/cucumber/TextCommonSteps.md) | Shared exception/text/date steps plus the custom `{booleanValue}` parameter type |
+| [UserCommonSteps](docs/guru/nicks/commons/cucumber/UserCommonSteps.md) | `Given` steps storing user ID, name, and email into `UserWorld` |
+
+#### `guru.nicks.commons.cucumber.world` — scenario-scoped state ("worlds")
+
+| Class | Purpose |
+|---|---|
+| [NumberWorld](docs/guru/nicks/commons/cucumber/world/NumberWorld.md) | Scenario-scoped slots for nine numeric values (`int`/`long`/`double` × 3) |
+| [RestWorld](docs/guru/nicks/commons/cucumber/world/RestWorld.md) | Scenario-scoped MockMvc state: URL template, URI variables, content type, last `ResultActions` |
+| [TextWorld](docs/guru/nicks/commons/cucumber/world/TextWorld.md) | Scenario-scoped text-test state with `ServletException`/`InvocationTargetException` unwrapping |
+| [UserWorld](docs/guru/nicks/commons/cucumber/world/UserWorld.md) | Scenario-scoped user fields: ID, username, password, email, password-policy flag |
+
 ## AI Tip
 
 Grab a 10% discount on **GLM Coding Plan**.
